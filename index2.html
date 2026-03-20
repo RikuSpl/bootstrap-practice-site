@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en" data-bs-theme="dark">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+        <style>
+            .grid-img {
+                width: 100%;
+                height: 358px;
+                object-fit: cover;
+            }
+        </style>
+    </head>
+
+    <body>
+        <header>
+            <!-- Nav tabs -->
+            <ul
+                class="nav nav-tabs"
+                id="navId"
+                role="tablist"
+            >
+                <li class="nav-item">
+                    <a
+                        href="#tab1Id"
+                        class="nav-link active"
+                        data-bs-toggle="tab"
+                        aria-current="page"
+                        >Active</a
+                    >
+                </li>
+                <li class="nav-item dropdown">
+                    <a
+                        class="nav-link dropdown-toggle"
+                        data-bs-toggle="dropdown"
+                        href="#"
+                        role="button"
+                        aria-haspopup="true"
+                        aria-expanded="false"
+                        >Dropdown</a
+                    >
+                    <div class="dropdown-menu">
+                        <a class="dropdown-item" href="#tab2Id">Action</a>
+                        <a class="dropdown-item" href="#tab3Id">Another action</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="#tab4Id">Action</a>
+                    </div>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <a href="#tab5Id" class="nav-link" data-bs-toggle="tab"
+                        >Another link</a
+                    >
+                </li>
+                <li class="nav-item" role="presentation">
+                    <a href="#" class="nav-link disabled" data-bs-toggle="tab"
+                        >Disabled</a
+                    >
+                </li>
+            </ul>
+            
+            <!-- Tab panes -->
+            <div class="tab-content" id="myTabContent">
+                <div class="tab-pane fade show active" id="tab1Id" role="tabpanel">
+                    
+                </div>
+                <div class="tab-pane fade" id="tab2Id" role="tabpanel"></div>
+                <div class="tab-pane fade" id="tab3Id" role="tabpanel"></div>
+                <div class="tab-pane fade" id="tab4Id" role="tabpanel"></div>
+                <div class="tab-pane fade" id="tab5Id" role="tabpanel"></div>
+            </div>
+            
+            <!-- (Optional) - Place this js code after initializing bootstrap.min.js or bootstrap.bundle.min.js -->
+            <script>
+                var triggerEl = document.querySelector("#navId a");
+                bootstrap.Tab.getInstance(triggerEl).show(); // Select tab by name
+            </script>
+            
+        </header>
+        <main>
+            <div id="carouselId" class="carousel slide w-50 mx-auto my-5" data-bs-ride="carousel">
+                <div class="carousel-inner" role="listbox">
+                    <div class="carousel-item active">
+                        <img
+                            src="./kuvat/bodsa-gannet-1611079.jpg"
+                            class="img-fluid"
+                            alt="First slide"
+                        />
+                    </div>
+                    <div class="carousel-item">
+                        <img
+                            src="./kuvat/karenpouls-bird-7459335_1920.jpg"
+                            class="img-fluid"
+                            alt="Second slide"
+                        />
+                    </div>
+                    <div class="carousel-item">
+                        <img
+                            src="./kuvat/makaraek-owl-6884773_1920.jpg"
+                            class="img-fluid"
+                            alt="Third slide"
+                        />
+                    </div>
+                </div>
+                <button
+                    class="carousel-control-prev"
+                    type="button"
+                    data-bs-target="#carouselId"
+                    data-bs-slide="prev"
+                >
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button
+                    class="carousel-control-next"
+                    type="button"
+                    data-bs-target="#carouselId"
+                    data-bs-slide="next"
+                >
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+
+            <h1 class="text-center">Gallery</h1>
+            <p class="text-center">Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam totam ullam eius aliquam, numquam eum optio explicabo assumenda dolores. Quas!</p>
+
+            <div class="container">
+                <div class="row row-cols-1 row-cols-md-2 g-3">
+                    <div class="col">
+                        <img class="img-fluid grid-img" src="./kuvat/anitaab-beef-3161141_1280.jpg">
+                    </div>
+                    <div class="col">
+                        <img class="img-fluid grid-img" src="./kuvat/anitaab-architecture-3162907_1280.jpg">
+                    </div>
+                    <div class="col">
+                        <img class="img-fluid grid-img" src="./kuvat/anitaab-mammals-3161127_1280.jpg">
+                    </div>
+                    <div class="col">
+                        <img class="img-fluid grid-img" src="./kuvat/anitaab-mammals-3161137_1280.jpg">
+                    </div>
+                    <div class="col">
+                        <img class="img-fluid grid-img" src="./kuvat/artyangel-churchyard-3817761_1280.jpg">
+                    </div>
+                    <div class="col">
+                        <img class="img-fluid grid-img" src="./kuvat/artyangel-flower-4277885_1920.jpg">
+                    </div>
+                </div>
+            </div>
+
+            <p class="text-center mt-2">Find more images <a href="">here</a></p>
+
+            <div class="container mb-5">
+                <div class="row justify-content-center gx-3s gy-3">
+                    <div class="col-auto">
+                        <div class="card h-100" style="width: 18rem;">
+                            <img src="./kuvat/willy66-seal-1056389_1280.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                                <a href="#" class="card-link">Card link</a>
+                                <a href="#" class="card-link">Another link</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <div class="card h-100" style="width: 18rem;">
+                            <img src="./kuvat/willy66-prairie-dog-1060845_1280.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                                <a href="#" class="card-link">Card link</a>
+                                <a href="#" class="card-link">Another link</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-auto">
+                        <div class="card h-100" style="width: 18rem;">
+                            <img src="./kuvat/willy66-nature-6751854_1280.jpg" class="card-img-top" alt="...">
+                            <div class="card-body">
+                                <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's content.</p>
+                                <a href="#" class="card-link">Card link</a>
+                                <a href="#" class="card-link">Another link</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <footer>
+            <!-- place footer here -->
+             
+        </footer>
+        <!-- Bootstrap JavaScript Libraries -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
